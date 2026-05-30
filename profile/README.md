@@ -70,7 +70,7 @@ flowchart LR
 
 <div align="center">
 
-### 🧩 KMISystem Development Team
+### 🧩 KMISystem SE4 Team
 
 `WPF` · `.NET` · `Windows Desktop` · `Automation`
 
