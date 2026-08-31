@@ -8,6 +8,8 @@
 
 **자동차 전동화 부품을 위한 검사·계측 자동화**
 
+[공식 홈페이지](https://kmisystem.com)
+
 ![.NET](https://img.shields.io/badge/.NET-10-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![C%23](https://img.shields.io/badge/C%23-WPF-239120?style=flat-square&logo=csharp&logoColor=white)
 ![Platform](https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square&logo=windows11&logoColor=white)
@@ -22,6 +24,17 @@
 
 검사 절차부터 계측 장비, 치구, 안전 인터록, 생산 이력까지 하나의 운용 흐름으로 연결해
 현장에서 신뢰할 수 있는 자동 검사 시스템을 만듭니다.
+
+## Production Tester Platform
+
+KMI System의 양산 검사 플랫폼은 설비별 차이를 코드 하드코딩이 아닌 구성 파일과
+모델 레시피로 관리합니다. 하나의 실행 기반에서 다음 기능을 조립해 다양한 검사기에 적용합니다.
+
+- 다슬롯 독립 검사와 모델별 자동 시퀀스
+- CAN/CAN FD, UDS/ISO-TP 기반 차량 통신·진단
+- 충·방전 파워, DMM/DAQ, 디지털 IO와 지그 제어
+- 안전 인터록, 바코드 추적성, MES·데이터베이스 연동
+- 검사 결과, 시계열 로그, SPC/MSA 품질 분석
 
 ## What We Build
 
